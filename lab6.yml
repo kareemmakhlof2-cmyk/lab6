@@ -1,4 +1,4 @@
-name: Lab 6 CI and deployment
+name: .github/workflows/lab6.yml
 on:
   push:
   workflow_dispatch:
