@@ -1,4 +1,4 @@
-name: .github/workflows/lab6.yml
+name:.github/workflows/lab6.yml
 on:
   push:
   workflow_dispatch:
